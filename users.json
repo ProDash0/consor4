@@ -1,0 +1,20 @@
+[
+    {
+        "username": "10315011181",
+        "password": "$2y$12$LgkO..v\/MlxJilb7r.PKFOty22i4IsYr8M8Ee1FrrVHtGhmv9G8He",
+        "fullname": "fabricio de",
+        "kyc": {
+            "selfie": "",
+            "front": "",
+            "back": ""
+        },
+        "financial": {
+            "renda": "R$ 3.333,33",
+            "veiculo_tipo": "Caminh\u00e3o",
+            "veiculo_valor": "R$ 33.333,33",
+            "entrada": "R$ 33,33"
+        },
+        "status": "Pendente",
+        "created_at": "2026-02-13 00:23:38"
+    }
+]
